@@ -9,7 +9,7 @@ on:
     inputs:
       games:
         description: Title IDs de los juegos que lleva la APK (separados por comas). Cuantos menos, más rápido compila
-        default: '010028600EBDA000,0100152000022000'   # Super Mario 3D World + Bowser's Fury, Mario Kart 8 Deluxe
+        default: '0100152000022000,010028600EBDA000,010035F022078000,0100F2C0115B6000'
 
 permissions:
   contents: read
